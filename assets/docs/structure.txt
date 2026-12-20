@@ -1,0 +1,22 @@
+app/
+├── (dashboard)/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── currency/
+│       └── page.tsx
+│
+components/
+├── dashboard/
+│   ├── overview.tsx
+│   └── ...
+│
+├── layout/
+│   ├── appshell.tsx
+│   ├── header.tsx
+│   └── sidebar.tsx
+│
+├── ai/
+│   ├── ai-assistant-button.tsx
+│   └── ai-assistant-panel.tsx
+│
+└── ui/
